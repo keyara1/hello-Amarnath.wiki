@@ -1,0 +1,17 @@
+Welcome to the hello-Amarnath wiki!
+
+Name: Amarnath Yadav
+
+Role: Software Developer
+
+date-of-Birth :09-07-1994
+
+birth-of-place: Siwan, Bihar
+
+Education: BE(Information Science and Engineering), Banglore From VTU University
+
+
+
+
+
+ 
